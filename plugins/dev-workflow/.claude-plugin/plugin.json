@@ -1,0 +1,4 @@
+{
+  "name": "dev-workflow",
+  "description": "Issue-to-PR pipeline: requirement analysis, Jira ticket creation, branch conventions, system design, implementation planning, implementation, local review, and PR creation"
+}

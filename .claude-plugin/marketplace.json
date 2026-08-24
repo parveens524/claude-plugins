@@ -1,0 +1,14 @@
+{
+  "name": "parveen-plugins",
+  "owner": {
+    "name": "parveensharma"
+  },
+  "plugins": [
+    {
+      "name": "dev-workflow",
+      "source": "./plugins/dev-workflow",
+      "description": "Issue-to-PR pipeline: requirement analysis, Jira ticket creation, branch conventions, system design, implementation planning, implementation, local review, and PR creation",
+      "version": "1.0.0"
+    }
+  ]
+}
