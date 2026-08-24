@@ -18,7 +18,7 @@ You create the feature's docs folder, so you own its naming. Everything after yo
 reuses the folder you created.
 
 ```
-/Users/parveensharma/Documents/Services-features/<repo>/<service>/<feature>/requirement.md
+/Users/{{username}}/Documents/Services-features/<repo>/<service>/<feature>/requirement.md
 ```
 
 ```bash

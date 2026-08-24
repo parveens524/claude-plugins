@@ -1,12 +1,11 @@
-# parveen-plugins
+# dev-plugins
 
 Personal Claude Code plugin marketplace.
 
 ## Install
 
 ```
-/plugin marketplace add /Users/parveensharma/Documents/claude-plugins
-/plugin install dev-workflow@parveen-plugins
+
 ```
 
 Then restart or run `/plugin` to confirm it loaded.
@@ -57,7 +56,7 @@ The three specification documents live **outside** the repo, one folder per
 feature:
 
 ```
-/Users/parveensharma/Documents/Services-features/
+/Users/{{username}}/Documents/Services-features/
   <repo>/<service>/<feature>/
     requirement.md    phase 1 — problem, scope, acceptance criteria
     design.md         phase 4 — approach, alternatives rejected, failure modes
