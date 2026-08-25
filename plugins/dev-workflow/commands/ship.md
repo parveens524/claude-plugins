@@ -31,7 +31,7 @@ yourself instead of dispatching its agent — that silently drops it to Sonnet.
 The three specification documents live outside the repo, one folder per feature:
 
 ```
-/Users/{{username}}/Documents/Services-features/<repo>/<service>/<feature>/
+{{path}}/Services-features/<repo>/<service>/<feature>/
     requirement.md    Phase 1
     design.md         Phase 4
     plan.md           Phase 5

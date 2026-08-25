@@ -56,7 +56,7 @@ The three specification documents live **outside** the repo, one folder per
 feature:
 
 ```
-/Users/{{username}}/Documents/Services-features/
+{{path}}/Services-features/
   <repo>/<service>/<feature>/
     requirement.md    phase 1 — problem, scope, acceptance criteria
     design.md         phase 4 — approach, alternatives rejected, failure modes
