@@ -18,10 +18,17 @@ You create the feature's docs folder, so you own its naming. Everything after yo
 reuses the folder you created.
 
 ```
-{{path}}/Services-features/<repo>/<service>/<feature>/requirement.md
+<docs-root>/<repo>/<service>/<feature>/requirement.md
 ```
 
+`<docs-root>` is never hardcoded. Resolve it once, in order:
+
+1. `$SHIP_FEATURE_DOCS_ROOT` if set.
+2. Otherwise fall back to `$HOME/Services-features` and tell the author you used
+   the default (one line, not a question) so they know they can set the env var.
+
 ```bash
+DOCS_ROOT="${SHIP_FEATURE_DOCS_ROOT:-$HOME/Services-features}"
 REPO=$(basename "$(git rev-parse --show-toplevel)")
 ```
 

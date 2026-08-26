@@ -56,13 +56,16 @@ The three specification documents live **outside** the repo, one folder per
 feature:
 
 ```
-{{path}}/Services-features/
+<docs-root>/
   <repo>/<service>/<feature>/
     requirement.md    phase 1 — problem, scope, acceptance criteria
     design.md         phase 4 — approach, alternatives rejected, failure modes
     plan.md           phase 5 — ordered slices, owners, AC coverage
 ```
 
+`<docs-root>` is never hardcoded into the plugin. `requirement-analyst` resolves
+it from `$SHIP_FEATURE_DOCS_ROOT`, falling back to `$HOME/Services-features` only
+if that's unset — set the env var to move the whole tree somewhere else.
 `<service>` is the `apps/` or `libs/` workspace being changed, and is omitted for
 repos with no workspace layout. `<feature>` is a slug from the requirement, not
 the ticket — phase 1 runs before the ticket exists.

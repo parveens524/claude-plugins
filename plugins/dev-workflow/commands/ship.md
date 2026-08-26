@@ -31,16 +31,17 @@ yourself instead of dispatching its agent — that silently drops it to Sonnet.
 The three specification documents live outside the repo, one folder per feature:
 
 ```
-{{path}}/Services-features/<repo>/<service>/<feature>/
+<docs-root>/<repo>/<service>/<feature>/
     requirement.md    Phase 1
     design.md         Phase 4
     plan.md           Phase 5
 ```
 
-The `requirement-analyst` agent creates this folder in Phase 1 and owns the naming
-rules for `<repo>`, `<service>` and `<feature>`. Take the absolute path from its
-report and pass it to every later phase and every agent dispatch — resolve it
-once, do not re-derive it.
+`<docs-root>` is not hardcoded: it is `$SHIP_FEATURE_DOCS_ROOT` if set, otherwise
+`$HOME/Services-features`. The `requirement-analyst` agent creates this folder in
+Phase 1 and owns the naming rules for `<repo>`, `<service>` and `<feature>`. Take
+the absolute path from its report and pass it to every later phase and every
+agent dispatch — resolve it once, do not re-derive it.
 
 These files are the specification. Do not restate their contents in the state
 file below; two copies of the acceptance criteria will disagree by Phase 7.
